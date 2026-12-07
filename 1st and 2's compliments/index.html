@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1st and 2's Complements - Solver for 1's and 2's Complement</title>
+
+  <!-- Fonts (needs internet; the page still works with fallback fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <a class="brand" href="index.html">1st and 2's Complements</a>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="solver.html">Solver</a>
+      <a href="practice.html">Practice</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Type in a binary problem. Get the answer and every step.</h1>
+        <p class="lead">
+          This website solves 1's complement and 2's complement problems and shows
+          how each answer is found, so you can follow the logic instead of
+          just copying a result.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="solver.html">Solve a problem</a>
+          <a class="btn btn-secondary" href="learn.html">Learn the basics</a>
+        </div>
+      </div>
+
+      <!-- LIVE DEMO -->
+      <div class="demo" aria-labelledby="demo-title">
+        <h2 id="demo-title">Try it: tap a bit to flip it</h2>
+
+        <div class="row">
+          <span class="row-label">Original</span>
+          <div class="bits" id="original"></div>
+        </div>
+
+        <div class="row">
+          <span class="row-label">1's complement<small>flip every bit</small></span>
+          <div class="bits" id="ones"></div>
+        </div>
+
+        <div class="row">
+          <span class="row-label">2's complement<small>1's complement + 1</small></span>
+          <div class="bits" id="twos"></div>
+        </div>
+
+        <p class="demo-value" id="value" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- WHAT YOU CAN DO -->
+    <section class="section">
+      <h2>What you can solve here</h2>
+      <ul class="features">
+        <li>
+          <strong>Find the 1's complement</strong>
+          <span>Flip every bit of a binary number.</span>
+        </li>
+        <li>
+          <strong>Find the 2's complement</strong>
+          <span>Flip the bits, then add 1.</span>
+        </li>
+        <li>
+          <strong>Convert negative numbers</strong>
+          <span>Change a decimal number such as -25 to binary, and back.</span>
+        </li>
+        <li>
+          <strong>Subtract using complements</strong>
+          <span>Turn subtraction into addition, the way computers do it.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- SHORT INTRO -->
+    <section class="section intro">
+      <h2>What are 1's and 2's complement?</h2>
+      <div class="intro-grid">
+        <p>
+          <strong>1's complement</strong> is made by changing every 1 to 0 and
+          every 0 to 1. For example, <code>1011</code> becomes <code>0100</code>.
+        </p>
+        <p>
+          <strong>2's complement</strong> is the 1's complement plus 1. For
+          example, <code>1011</code> becomes <code>0100</code>, then
+          <code>0101</code>.
+        </p>
+        <p>
+          Computers use 2's complement to store negative numbers, because the
+          same circuit can then add and subtract.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>1st and 2nd Complements - a Logic class project on binary complements.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

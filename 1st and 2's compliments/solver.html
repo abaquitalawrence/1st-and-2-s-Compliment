@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solver - 1st and 2nd Complements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">1st and 2nd Complements</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="solver.html" aria-current="page">Solver</a>
+      <a href="practice.html">Practice</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow">
+      <h1 class="page-title">Problem Solver</h1>
+      <p class="lead">Choose a problem type, type your numbers, and press Solve. You will see every step.</p>
+
+      <form id="solver-form" class="panel" novalidate>
+        <label for="type">Problem type</label>
+        <select id="type">
+          <option value="ones">Find the 1's complement (binary)</option>
+          <option value="twos">Find the 2's complement (binary)</option>
+          <option value="dec2twos">Decimal to 2's complement</option>
+          <option value="twos2dec">2's complement to decimal</option>
+          <option value="subtract">Subtract using 2's complement (A - B)</option>
+          <option value="overflow">Add and check for overflow (A + B)</option>
+        </select>
+
+        <label for="bits">Bit length</label>
+        <select id="bits">
+          <option value="4">4 bits</option>
+          <option value="8" selected>8 bits</option>
+          <option value="16">16 bits</option>
+        </select>
+        <small id="bits-note"></small>
+
+        <label for="in1" id="label1">Binary number</label>
+        <input id="in1" type="text" autocomplete="off" spellcheck="false">
+
+        <div class="field" id="second" hidden>
+          <label for="in2" id="label2">Number B</label>
+          <input id="in2" type="text" autocomplete="off" spellcheck="false">
+        </div>
+
+        <button class="btn btn-primary" type="submit">Solve</button>
+      </form>
+
+      <div class="result" id="result" aria-live="polite"></div>
+
+      <section class="section">
+        <h2>Examples</h2>
+        <div class="chips">
+          <button class="chip" type="button" data-type="ones" data-bits="8" data-v1="10110100">1's complement of 10110100</button>
+          <button class="chip" type="button" data-type="twos" data-bits="8" data-v1="01011010">2's complement of 01011010</button>
+          <button class="chip" type="button" data-type="dec2twos" data-bits="8" data-v1="-25">-25 in 8 bits</button>
+          <button class="chip" type="button" data-type="twos2dec" data-bits="8" data-v1="11100111">11100111 to decimal</button>
+          <button class="chip" type="button" data-type="subtract" data-bits="8" data-v1="9" data-v2="5">9 - 5</button>
+          <button class="chip" type="button" data-type="overflow" data-bits="8" data-v1="100" data-v2="50">100 + 50 (8 bits)</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Your history</h2>
+        <ul class="history-list" id="history"></ul>
+        <button class="link-btn" type="button" id="clear-history">Clear history</button>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>1st and 2nd Complements - a Logic class project on binary complements.</p>
+  </footer>
+  <script src="complement.js"></script>
+  <script src="solver.js"></script>
+</body>
+</html>

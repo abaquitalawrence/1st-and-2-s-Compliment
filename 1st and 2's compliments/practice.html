@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice - 1st and 2nd Complements</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">1st and 2nd Complements</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="learn.html">Learn</a>
+      <a href="solver.html">Solver</a>
+      <a href="practice.html" aria-current="page">Practice</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="narrow">
+      <h1 class="page-title">Practice</h1>
+      <p class="lead">Answer random problems. After each answer you will see the full solution.</p>
+
+      <div class="panel">
+        <label for="pbits">Bit length</label>
+        <select id="pbits">
+          <option value="4">4 bits</option>
+          <option value="8" selected>8 bits</option>
+        </select>
+
+        <p class="score" id="score">Score: 0 / 0</p>
+        <p class="question" id="question"></p>
+
+        <label for="answer">Your answer</label>
+        <input id="answer" type="text" autocomplete="off" spellcheck="false">
+
+        <div class="btn-row">
+          <button class="btn btn-primary" type="button" id="check">Check answer</button>
+          <button class="btn btn-secondary" type="button" id="next">Next question</button>
+        </div>
+        <p class="feedback" id="feedback" hidden aria-live="polite"></p>
+      </div>
+
+      <div class="result" id="explain"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>1st and 2nd Complements - a Logic class project on binary complements.</p>
+  </footer>
+  <script src="complement.js"></script>
+  <script src="practice.js"></script>
+</body>
+</html>
